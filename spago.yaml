@@ -1,0 +1,73 @@
+package:
+  name: argonaut-core
+  dependencies:
+    - arrays
+    - control
+    - either
+    - foreign-object
+    - functions
+    - gen
+    - maybe
+    - nonempty
+    - prelude
+    - strings
+    - tailrec
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+      - effect
+      - exceptions
+      - foldable-traversable
+      - minibench
+      - partial
+      - quickcheck
+      - refs
+      - st
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    arrays:
+      git: "https://github.com/0x000000000000000000001/pypurs-arrays.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    exceptions:
+      git: "https://github.com/0x000000000000000000001/pypurs-exceptions.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    foreign-object:
+      git: "https://github.com/0x000000000000000000001/pypurs-foreign-object.git"
+      ref: "main"
+    functions:
+      git: "https://github.com/0x000000000000000000001/pypurs-functions.git"
+      ref: "main"
+    partial:
+      git: "https://github.com/0x000000000000000000001/pypurs-partial.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    quickcheck:
+      git: "https://github.com/0x000000000000000000001/pypurs-quickcheck.git"
+      ref: "main"
+    refs:
+      git: "https://github.com/0x000000000000000000001/pypurs-refs.git"
+      ref: "main"
+    st:
+      git: "https://github.com/0x000000000000000000001/pypurs-st.git"
+      ref: "main"
+    strings:
+      git: "https://github.com/0x000000000000000000001/pypurs-strings.git"
+      ref: "main"
